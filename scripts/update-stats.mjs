@@ -17,6 +17,10 @@ const API_URL =
 const here = dirname(fileURLToPath(import.meta.url));
 const STATS_FILE = resolve(here, "../src/data/stats.json");
 const CALENDAR_FILE = resolve(here, "../src/data/calendarEvents.json");
+// Sign-up sheets that aren't real events (tests, or a duplicate of another event's sheet) — not counted as sign-ups.
+const IGNORED_SHEETS = [/^testing$/i, /dont use/i];
+// Calendar entries that belong to another event (e.g. drinks before the Halloween party) — not counted as hosted events.
+const IGNORED_CALENDAR_TITLES = [/^pre-event/i];
 
 /** Big numbers are shown rounded down to the nearest 10 with a "+" (226 → 220+); small ones stay exact. */
 function rounded(value) {
@@ -51,7 +55,9 @@ function countHostedEvents(now) {
   }
   const { events } = JSON.parse(readFileSync(CALENDAR_FILE, "utf8"));
   const from = academicYearStart(now).toISOString();
-  return events.filter((e) => e.start >= from && new Date(e.end) <= now).length;
+  return events.filter(
+    (e) => e.start >= from && new Date(e.end) <= now && !IGNORED_CALENDAR_TITLES.some((re) => re.test(e.title)),
+  ).length;
 }
 
 async function main() {
@@ -64,7 +70,9 @@ async function main() {
 
   const signups = await fetchSignupStats();
   if (signups) {
-    set("eventSignups", rounded(signups.totalSignups));
+    const realEvents = (signups.events ?? []).filter((e) => !IGNORED_SHEETS.some((re) => re.test(e.event)));
+    const totalSignups = signups.events ? realEvents.reduce((sum, e) => sum + e.signups, 0) : signups.totalSignups;
+    set("eventSignups", rounded(totalSignups));
     set("activeMembers", rounded(signups.uniqueMembers));
   }
 

@@ -2,12 +2,12 @@
   "stats": [
     {
       "key": "eventSignups",
-      "value": 230,
+      "value": 550,
       "suffix": "+"
     },
     {
       "key": "eventsHosted",
-      "value": 6,
+      "value": 16,
       "suffix": ""
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "key": "activeMembers",
-      "value": 130,
+      "value": 310,
       "suffix": "+"
     }
   ],

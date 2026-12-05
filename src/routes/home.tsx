@@ -53,7 +53,7 @@ export default function Home() {
               Event Stats This Year
             </ScrollReveal>
             <p className="text-gray-500 text-xs italic" style={{ textAlign: "center", marginTop: "-4px", marginBottom: "16px" }}>
-              Sign-ups only count events with a sign-up form · updated weekly
+              Sign-ups only count events with a sign-up form · updated daily
             </p>
             <Stats />
           </SectionWrapper>

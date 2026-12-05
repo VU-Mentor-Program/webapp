@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-07T19:00:28.364Z",
+  "generated": "2026-12-05T16:54:29.570Z",
   "calendarId": "c_8587df64148f09cdec693c7348104a948c95a65d02ca3f579b41fab013b9ab73@group.calendar.google.com",
   "events": [
     {
@@ -116,8 +116,37 @@
     {
       "id": "3jkib4k5ekiq8pk61o48dfa0cd@google.com",
       "title": "Uber Office Tour",
-      "start": "2026-11-30T09:15:00.000Z",
-      "end": "2026-11-30T11:15:00.000Z",
+      "start": "2026-11-30T09:00:00.000Z",
+      "end": "2026-11-30T11:30:00.000Z",
+      "allDay": false
+    },
+    {
+      "id": "5q011kr9s0nukbtg9c1obgqu7s@google.com",
+      "title": "Python Exam Prep",
+      "start": "2026-12-04T10:00:00.000Z",
+      "end": "2026-12-04T12:00:00.000Z",
+      "allDay": false
+    },
+    {
+      "id": "7090188dibf157srd25f3vabt2@google.com",
+      "title": "JetBrains Office tour",
+      "start": "2026-12-07T17:00:00.000Z",
+      "end": "2026-12-07T20:00:00.000Z",
+      "allDay": false,
+      "location": "Terrace Tower, Gelrestraat 16, 1079 MZ Amsterdam, Netherlands"
+    },
+    {
+      "id": "0orrsoakr0jvt63m3oc20hfbgb@google.com",
+      "title": "Pancake Boat",
+      "start": "2026-12-11T16:45:00.000Z",
+      "end": "2026-12-11T19:45:00.000Z",
+      "allDay": false
+    },
+    {
+      "id": "5ht4mpi3kulsi7g4avfa9l60b7@google.com",
+      "title": "Intelligent Systems Exam Prep",
+      "start": "2026-12-17T12:00:00.000Z",
+      "end": "2026-12-17T14:00:00.000Z",
       "allDay": false
     }
   ]
