@@ -37,6 +37,7 @@ export const partnerGroups: PartnerGroup[] = [
       { name: "Prosus", logo: `${LOGO_DIR}/prosus.png` },
       { name: "AI House Amsterdam", logo: `${LOGO_DIR}/aihouse.png` },
       { name: "JetBrains", logo: `${LOGO_DIR}/jetbrains.svg` },
+      { name: "Uber", logo: `${LOGO_DIR}/uber.svg` },
     ],
   },
 ];

@@ -5,7 +5,7 @@ import { useTranslations } from "../contexts/TranslationContext";
 
 const ROTATE_MS = 5000;
 const STAGGER_S = 0.08;
-const MAX_LOGOS = 4;
+const MAX_LOGOS = 6;
 
 const shuffle = <T,>(items: T[]): T[] => {
   const a = [...items];
@@ -93,9 +93,13 @@ export const PartnerLogos: React.FC = () => {
         </AnimatePresence>
       </div>
 
-      <div className="flex flex-wrap justify-center gap-y-10">
+      {/* one row on desktop however many logos the group shows */}
+      <div
+        className="flex flex-wrap justify-center gap-y-10"
+        style={{ "--slot-width": `${100 / state.picks.length}%` } as React.CSSProperties}
+      >
         {state.picks.map((partner, slot) => (
-          <div key={slot} className="relative w-1/2 md:w-1/4 px-3 h-16 md:h-28 flex items-center justify-center">
+          <div key={slot} className="relative w-1/3 md:w-[var(--slot-width)] px-3 h-16 md:h-28 flex items-center justify-center">
             <AnimatePresence mode="wait" initial={false}>
               <motion.div
                 key={`${state.tick}-${partner.name}`}
