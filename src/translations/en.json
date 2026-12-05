@@ -202,7 +202,13 @@
     "equinix_tour_desc": "Our first office tour of the year: a look inside one of Amsterdam's data centres, all the way up to the rooftop. Turns out the cloud is a very real building.",
     "halloween_party_title": "Halloween Party",
     "halloween_party_date": "October 31, 2026",
-    "halloween_party_desc": "Costumes on, lights down: Halloween night at The Other Side, from pre-drinks to the dance floor."
+    "halloween_party_desc": "Costumes on, lights down: Halloween night at The Other Side, from pre-drinks to the dance floor.",
+    "prosus_tour_title": "Prosus Office Tour",
+    "prosus_tour_date": "November 11, 2026",
+    "prosus_tour_desc": "An evening at Prosus: talks on how they build AI for online shopping, a Q&A with the team, and a humanoid robot that stole the show.",
+    "uber_tour_title": "Uber Office Tour",
+    "uber_tour_date": "November 30, 2026",
+    "uber_tour_desc": "A morning at Uber's Amsterdam office: pastries, talks from the team, plenty of questions and a backpack to take home."
   },
   "forms": {
     "exam_title": "Exam Preparation Feedback",

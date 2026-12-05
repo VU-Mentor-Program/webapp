@@ -195,7 +195,13 @@
     "equinix_tour_desc": "Ons eerste bedrijfsbezoek van het jaar: een kijkje in een van de datacenters van Amsterdam, tot helemaal op het dak. De cloud blijkt gewoon een gebouw te zijn.",
     "halloween_party_title": "Halloweenfeest",
     "halloween_party_date": "31 oktober 2026",
-    "halloween_party_desc": "Kostuums aan, lichten uit: Halloweennacht in The Other Side, van de borrel vooraf tot de dansvloer."
+    "halloween_party_desc": "Kostuums aan, lichten uit: Halloweennacht in The Other Side, van de borrel vooraf tot de dansvloer.",
+    "prosus_tour_title": "Bedrijfsbezoek Prosus",
+    "prosus_tour_date": "11 november 2026",
+    "prosus_tour_desc": "Een avond bij Prosus: talks over hoe ze AI voor online winkelen bouwen, een Q&A met het team en een humanoïde robot die de show stal.",
+    "uber_tour_title": "Bedrijfsbezoek Uber",
+    "uber_tour_date": "30 november 2026",
+    "uber_tour_desc": "Een ochtend op het Amsterdamse kantoor van Uber: gebak, talks van het team, veel vragen en een rugzak om mee naar huis te nemen."
   },
   "forms": {
     "exam_title": "Feedback over tentamenvoorbereiding",
