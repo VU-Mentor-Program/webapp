@@ -23,16 +23,16 @@
   ],
   "topEvents": [
     {
+      "name": "Uber Office Tour",
+      "signups": 150
+    },
+    {
       "name": "Mexican Dinner",
       "signups": 105
     },
     {
-      "name": "Game Night",
-      "signups": 47
-    },
-    {
-      "name": "Equinix Data Centre Tour",
-      "signups": 44
+      "name": "Halloween Club Night",
+      "signups": 72
     }
   ],
   "recentEvents": [
